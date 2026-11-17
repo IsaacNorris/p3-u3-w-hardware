@@ -26510,6 +26510,86 @@
 			)
 		)
 	)
+	(gr_line
+		(start 145 80.5)
+		(end 145.5 80)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "B.SilkS")
+		(uuid "35c45059-5094-44ea-abe7-2060b1311fbe")
+	)
+	(gr_line
+		(start 145 80.5)
+		(end 145.5 81)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "B.SilkS")
+		(uuid "d62b2686-f40a-4cf1-bde6-4d672dc6351c")
+	)
+	(gr_line
+		(start 145.5 80)
+		(end 145.5 81)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "B.SilkS")
+		(uuid "dee826e3-be67-49e4-88f9-e9cdca1818dd")
+	)
+	(gr_line
+		(start 146 80.5)
+		(end 145 80.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "B.SilkS")
+		(uuid "b821d3b6-f175-4533-bd59-1e4510119a36")
+	)
+	(gr_line
+		(start 147.75 78.75)
+		(end 147.25 79.25)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "B.SilkS")
+		(uuid "9162cbaa-0fe2-4021-86a9-069b2156df89")
+	)
+	(gr_line
+		(start 147.75 78.75)
+		(end 148.25 79.25)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "B.SilkS")
+		(uuid "1dc0e829-59be-4814-84ee-f25992662a7d")
+	)
+	(gr_line
+		(start 147.75 79.75)
+		(end 147.75 78.75)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "B.SilkS")
+		(uuid "80c0e0f4-d052-4643-b371-502d388cc939")
+	)
+	(gr_line
+		(start 148.25 79.25)
+		(end 147.25 79.25)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "B.SilkS")
+		(uuid "fbb2d3c0-40c0-4a99-9e5a-ef18731a8ff1")
+	)
 	(gr_rect
 		(start 140.6 39.6)
 		(end 154.6 129.6)
@@ -26521,6 +26601,30 @@
 		(locked yes)
 		(layer "Edge.Cuts")
 		(uuid "e0cfe749-5686-4abd-a0bc-4b354f47a352")
+	)
+	(gr_text "x"
+		(at 145.5 82 0)
+		(layer "B.SilkS")
+		(uuid "e4eafbf2-c37c-4134-8085-71fcde482c6d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom mirror)
+		)
+	)
+	(gr_text "y"
+		(at 148 78 0)
+		(layer "B.SilkS")
+		(uuid "9068d3fd-b4b8-44b3-8cb2-51ce7c92ed93")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom mirror)
+		)
 	)
 	(segment
 		(start 152.3 119.51)
